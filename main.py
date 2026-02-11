@@ -108,6 +108,15 @@ def main():
         test_size=args.test_size,
         return_test=True)
 
+    print(len(dataset))
+    print("this is", len(dataset[0]))
+    print(len(dataset[0][0]))
+    print(len(dataset[0][1]), dataset[0][1])
+    print(len(dataset[0][2]), dataset[0][2])
+    print(len(dataset[0][0][0]))
+    print("okokok", dataset[0][0][0][0])
+
+    exit()
     # obtain target value normalizer
     if args.task == 'classification':
         normalizer = Normalizer(torch.zeros(2))
